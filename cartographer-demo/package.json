@@ -1,0 +1,9 @@
+{
+  "name": "cartographer-browser-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test engine.test.js",
+    "build": "node build.mjs"
+  }
+}
