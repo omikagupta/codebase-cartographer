@@ -33,3 +33,8 @@ Copy .env.example to .env and configure a local Neo4j password and allowed repos
 This independent repository is an adaptation of an existing project, imported with permission reported by Omika Gupta. The upstream source snapshot was identified by tree fa0926f8e8bec726fb16db32840813b90b3ea9da. No upstream license file was present; no license is asserted on the original author's behalf. No claim is made to original authorship of the imported local stack.
 
 Adaptation work: independently implemented browser workspace, bounded local file ingestion, dependency analysis and impact trace, responsive visual redesign, tests, deployment boundary, documentation and accessibility revisions. The adaptation was developed with AI assistance.
+
+
+## Multi-page public workspace
+
+Public routes: `/`, `/map/`, `/review/`, `/report/`, `/guide/`. Optional tab retention keeps selected source in session storage across navigation; disable it or load the sample to clear. Report export contains dependency metadata, not file contents.
